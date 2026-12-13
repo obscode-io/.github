@@ -23,7 +23,7 @@ You own the code from the first commit.
 
 ---
 
-## Start with the 5-Day AI Audit &nbsp;·&nbsp; $500
+## Start with the 5-Day AI Audit
 
 For owners who want to know where AI or automation will save time and money before they pay for a build. Over five days we sit with the people who do the work and look at how your current tools get used. You come away with:
 
@@ -40,13 +40,13 @@ The first 30-minute call is free. If the audit won't help you, we'll say so on t
 
 ## What we build
 
-| Service | Built for | From | Timeline |
-|---|---|:---:|:---:|
-| [**AI agents and multi-agent systems**](https://obscode.io/services/ai-agents/) | AI inside your product that holds up in production | $8k | 3 to 6 weeks |
-| [**Automations and integrations**](https://obscode.io/services/automation-integrations/) | Reports, CRM updates, scraping and follow-ups that Zapier or n8n can't carry alone | $4k | 1 to 3 weeks |
-| [**SaaS MVPs, end to end**](https://obscode.io/services/saas-mvp/) | A validated idea built as a real product with auth, payments and admin | $6k | about 4 weeks |
-| [**Fixing vibe-coded prototypes**](https://obscode.io/services/prototype-rescue/) | Apps built with Lovable, Cursor, Bolt or v0 that are now slow or insecure | $3k | 1 to 3 weeks |
-| [**Multi-tenant SaaS infrastructure**](https://obscode.io/services/multi-tenant-saas/) | B2B products that need workspaces, seats, roles and per-workspace billing | $12k | 4 to 8 weeks |
+| Service | Built for | Timeline |
+|---|---|:---:|
+| [**AI agents and multi-agent systems**](https://obscode.io/services/ai-agents/) | AI inside your product that holds up in production | 3 to 6 weeks |
+| [**Automations and integrations**](https://obscode.io/services/automation-integrations/) | Reports, CRM updates, scraping and follow-ups that Zapier or n8n can't carry alone | 1 to 3 weeks |
+| [**SaaS MVPs, end to end**](https://obscode.io/services/saas-mvp/) | A validated idea built as a real product with auth, payments and admin | about 4 weeks |
+| [**Fixing vibe-coded prototypes**](https://obscode.io/services/prototype-rescue/) | Apps built with Lovable, Cursor, Bolt or v0 that are now slow or insecure | 1 to 3 weeks |
+| [**Multi-tenant SaaS infrastructure**](https://obscode.io/services/multi-tenant-saas/) | B2B products that need workspaces, seats, roles and per-workspace billing | 4 to 8 weeks |
 
 We also build iOS and Android apps in React Native, internal tools and admin panels, and Arabic or right-to-left interfaces. Taking over a codebase from another team? We start with a free 2 to 3 hour code review.
 
